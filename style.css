@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@100..900&family=Lexend:wght@100..900&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Urbanist",sans-serif;
+}
+
+:root{
+    --bs-dark-color:#1a1d20;
+    --bs-dark-primary:#1c1c1c;
+    --bs-main-color:#fff;
+    --bs-primary-color:#c6c6c6;
+    --secondary-color:#29a9fd;
+    --bs-supporting-color:#C850C0;
+}
+
+h1,h2,h3,h4,h5{
+    font-family:'Lexend',sans-serif;
+    color:var(--bs-dark-color)
+}
+h1{
+    font-size:3.8rem;
+    color:var(--bs-main-color)
+}
+h2{
+    line-height:3rem;
+    font-weight:600;
+    font-size:3.4rem;
+
+}
+p{
+    margin:0;
+    font-weight:400;
+    font-size:1rem;
+    color:var(--bs-dark-color);
+    letter-spacing:0.07rem;
+    line-height:1.55rem;
+    font-synthesis:none;
+    text-rendering:optimizeLegibility;
+}
+a{
+    text-decoration:none;
+}
+li{
+    list-style:none;
+}
+button, a {
+    font-size:1.15rem!important;
+    letter-spacing:0.03rem;
+    word-spacing:.1rem;
+}
+
+
+.common-heading{
+    font-size:2.8rem;
+    font-weight:500;
+    letter-spacing:0.01rem!important;
+}
+
+.common-title{
+    margin-bottom:4.2rem;
+}
+
+
+
+
+
+.para-width{
+    max-width:480px;
+}
+
+/*navbar style*/
+
+.nav-link{
+    color:var(--bs-primary-color)!important;
+    font-weight:bold;
+}
+.nav-link:hover{
+    color:var(--secondary-color)!important;
+}
+
+
+/*Hero seciton start*/
+.bg-main{
+    position: relative;
+}
+.hero-section{
+    min-height:80vh;
+    display:flex;
+    align-items:center;
+     padding-bottom: 120px;
+}
+
+
+.bg-color{
+    background-color:var(--bs-dark-primary);
+}
+
+.text-light-grey{
+    color:var(--bs-primary-color);
+}
+/* .bg-theme{
+    color:var(--bs-supporting-color);
+    background-image:none!important;
+} */
+
+    
+.hero-video--section {
+  width: 100%;
+  max-width: 30rem;   /* desktop pe limit */
+  border-radius: 2rem;
+
+
+
+}
+
+.custom-shape-divider-bottom-1775825658 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1775825658 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 150px;
+    margin-bottom: -2px; /* ← yeh add karo */
+}
+
+.custom-shape-divider-bottom-1775825658 .shape-fill {
+    fill: #FFFFFF;
+}
+
+
+
+
+/*Services Section*/
+
+.services-section{
+    padding:6rem 0 3rem 0!important;
+}
