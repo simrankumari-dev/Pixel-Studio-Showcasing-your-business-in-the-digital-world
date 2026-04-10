@@ -11,7 +11,7 @@
     --bs-dark-primary:#1c1c1c;
     --bs-main-color:#fff;
     --bs-primary-color:#c6c6c6;
-    --secondary-color:#29a9fd;
+    --bs-secondary-colors:#29a9fd;
     --bs-supporting-color:#C850C0;
 }
 
@@ -144,4 +144,11 @@ button, a {
 
 .services-section{
     padding:6rem 0 3rem 0!important;
+}
+
+.icon-span{
+    width:2.5rem;
+    height:2.5rem;
+    background-color:var(--bs-secondary-colors);
+    color:var(--bs-main-color);
 }
