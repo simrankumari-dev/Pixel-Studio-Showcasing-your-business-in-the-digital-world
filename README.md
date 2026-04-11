@@ -11,6 +11,21 @@ Pixel Studio is a responsive business website designed to showcase digital servi
 ### Services Section
 ![Services Section](./images/Services.jpeg)
 
+### Steps 
+![Steps](./images/steps.jpeg)
+
+### How We Generate Customers For You
+![How We Generate Customers For You](./images/generatecustomer.jpeg)
+
+### Testimonials 
+![Testimonials](./images/testimonials.jpeg)
+
+### SEO Tips
+![SEO Tips](./images/seotips.jpeg)
+
+### Contacts
+![contacts](./images/contact.jpeg)
+
 
 
 
