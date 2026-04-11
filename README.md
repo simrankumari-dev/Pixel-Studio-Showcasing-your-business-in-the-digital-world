@@ -100,4 +100,4 @@ This project is deployed using **Vercel**.
 ## 👩‍💻 Author
 **Simran Kumari**
 
-👉 Live Demo: 
+👉 Live Demo: "https://pixel-studio-services.vercel.app/"
