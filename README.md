@@ -5,6 +5,14 @@ Pixel Studio is a responsive business website designed to showcase digital servi
 
 ---
 ##Screenshots
+### Hero Section
+![Hero Section](./images/homepage.jpeg)
+
+### Services Section
+![Services Section](./images/Services.jpeg)
+
+
+
 
 
 ## 🎯 Project Goal
