@@ -4,6 +4,8 @@
 Pixel Studio is a responsive business website designed to showcase digital services like lead generation, SEO, and content marketing. It focuses on helping businesses grow by attracting high-quality leads and improving customer engagement.
 
 ---
+##Screenshots
+
 
 ## 🎯 Project Goal
 The main objective of this website is to:
